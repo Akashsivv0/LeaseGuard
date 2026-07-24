@@ -1,0 +1,13 @@
+langchain
+langgraph
+pydantic
+chromadb
+pypdf
+reportlab
+langchain-groq
+langchain-huggingface
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+jinja2
